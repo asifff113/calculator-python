@@ -1,6 +1,6 @@
 # Simple Python Calculator
 
-A calculator project with both web and command-line interfaces that perform basic arithmetic operations. This project was built by a 3-member team as a learning exercise.
+A calculator project with both web and command-line interfaces that perform basic arithmetic operations. 
 
 ## Features
 
