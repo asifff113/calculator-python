@@ -189,6 +189,12 @@
                 badge.className = 'badge badge-error';
                 return;
             }
+              if (op === '%' && b === 0) {
+        out.textContent = 'Cannot modulo by zero';
+        badge.textContent = 'Error';
+        badge.className = 'badge badge-error';
+        return;
+    }
 
             let result;
             switch (op) {
@@ -196,6 +202,7 @@
                 case '-': result = a - b; break;
                 case '*': result = a * b; break;
                 case '/': result = a / b; break;
+                case '%': result = a % b; break; 
                 default:
                     out.textContent = 'Invalid operator';
                     badge.textContent = 'Error';
@@ -240,6 +247,7 @@
                         <option value="-">-</option>
                         <option value="*">×</option>
                         <option value="/">÷</option>
+                        <option value="%">%</option>
                     </select>
                 </div>
                 <div class="field">
